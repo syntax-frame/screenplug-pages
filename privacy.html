@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="How ScreenPlug handles information and how this website is hosted.">
+  <title>Privacy — ScreenPlug</title>
+  <link rel="icon" type="image/png" href="assets/icon-light.png">
+  <link rel="icon" type="image/png" href="assets/icon-dark.png" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.png"><img src="assets/icon-light.png" alt="" width="40" height="40"></picture><span>ScreenPlug</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="support.html">Support</a><a aria-current="page" href="privacy.html">Privacy</a></nav></div></header>
+  <main id="main" class="container page">
+    <p class="eyebrow">PRIVACY</p><h1>ScreenPlug privacy policy</h1>
+    <p class="lead">ScreenPlug has no app account, analytics, tracking, or data-collection backend.</p>
+    <section><h2>Connections and network access</h2><p>ScreenPlug uses Local Network access and Bonjour to discover Macs advertising Screen Sharing. When you connect, Screen Sharing traffic goes to the Mac you selected, which streams its display to your device. In matched sessions, text is not automatically copied from the Mac; when you choose Paste, text is sent to the Mac.</p><p>ScreenPlug does not save private display images as host thumbnails in the matched flow.</p></section>
+    <section><h2>Information saved on your device</h2><p>Saved computers, trusted server keys, and preferences remain on your device. Saving a computer does not itself save its login. If you choose to remember a login, ScreenPlug stores the username and password in this device’s Keychain after the Mac accepts them. You may also save credentials from Add or Edit Computer; that action does not contact the Mac. Saved matched logins are scoped to the selected service, port, and trusted Screen Sharing key. They do not sync with iCloud or migrate to another device.</p><p>ScreenPlug keeps a short connection log in memory. It may include a Mac’s name, connection target or resolved address, connection states, and errors. The app does not write this log to disk or send it automatically. If you choose to share it using the system share sheet, review it first for sensitive information.</p></section>
+    <section><h2>Remove saved logins</h2><p>In ScreenPlug, open Settings → Saved logins → Forget all saved logins. To remove just one, touch and hold the Mac in the list and choose Forget saved login.</p></section><section><h2>Trust and retries</h2><p>A first-use Mac key is not independently verified and could belong to an impostor. A changed key stops the connection. During secure video setup retries, an unsaved password may be reused at most once in memory; further automatic retries require an eligible saved login. The temporary copy is discarded on use, cancellation, or when startup ends. It is not reused for a later manual retry or carried across a display switch.</p></section>
+    <section><h2>Website hosting</h2><p>If this site is hosted with GitHub Pages, GitHub logs visitor IP addresses for security purposes. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a> for information about GitHub’s handling of that data.</p></section>
+    <section><h2>Contact</h2><p>For privacy questions or requests about ScreenPlug, email <a href="mailto:ivicakopcalija@icloud.com">ivicakopcalija@icloud.com</a>.</p></section>
+  </main>
+  <footer><div class="container footer-inner"><span>ScreenPlug</span><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="support.html">Support</a></nav></div></footer>
+</body>
+</html>

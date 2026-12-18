@@ -34,6 +34,8 @@ nav a[aria-current="page"] { color: var(--text); font-weight: 700; }
 .eyebrow { margin: 0 0 .7rem; color: var(--muted); font-size: .78rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
 h1 { max-width: 13ch; margin: 0 0 1.2rem; font-size: clamp(2.6rem, 9vw, 5rem); line-height: 1.02; letter-spacing: -.055em; }
 .lead { max-width: 43rem; margin: 0; color: var(--muted); font-size: clamp(1.12rem, 2.6vw, 1.35rem); }
+.store-link { display: block; width: fit-content; margin-top: 1.5rem; }
+.store-link img { display: block; width: auto; }
 .availability { max-width: 43rem; margin-top: 1.4rem; color: var(--muted); font-size: .95rem; }
 .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding-bottom: 3rem; }
 .features article, .notice { padding: 1.35rem; border: 1px solid var(--line); border-radius: .9rem; background: var(--surface); }
